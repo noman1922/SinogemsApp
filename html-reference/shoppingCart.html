@@ -1,0 +1,68 @@
+<html>
+
+<head>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body>thoughtful philosophy
+    The user wants me to create a mobile iOS shopping cart screen for an electronics retailer called "SinoGems".
+    ### Brand Analysis &amp; Design System:
+    - **Brand Name:** SinoGems
+    - **Primary Color:** Bold Red (from the logo and buttons in the screenshots, looks like a `#c61111` or similar).
+    - **Secondary Color/Accents:** Light pink for the "View Cart" button, white background, light gray
+    borders/backgrounds for inputs.
+    - **Typography:** Clean sans-serif (Inter, Roboto, or similar).
+    - **Icons:** Material Icons (Close, Add, Remove).
+    - **Theme:** Clean, modern e-commerce.
+    ### Screen Layout:
+    1. **Header:**
+    * Title: "Shopping cart" (left-aligned)
+    * Action: "Close" icon with text (right-aligned)
+    2. **Cart Items List:**
+    * Each item:
+    * Thumbnail image (square)
+    * Product Details: Title, SKU (grey text)
+    * Remove icon (X) at top right of the item row.
+    * Quantity Selector: [-] [ 1 ] [+] (outlined box)
+    * Price: `1 x ৳ 3,290.00` (Red color)
+    3. **Sticky Footer:**
+    * Subtotal: Label on left, amount on right (bold, red).
+    * "View Cart" Button: Light pink background, red text.
+    * "Checkout" Button: Red background, white text.
+    ### Implementation Details:
+    - **Tailwind Config:**
+    - `primary`: Red (`#c61111`)
+    - `background-light`: White (`#ffffff`)
+    - `background-dark`: Very dark gray (`#121212`)
+    - `borderRadius`: `8px` or `DEFAULT`
+    - **Dual Mode Styling:** Use `dark:` variants for everything.
+    - **Components:**
+    - Item Row: Border bottom between items.
+    - Quantity Control: Flex container with borders.
+    - Buttons: Full-width, rounded.
+    ### Refinement based on Screenshots:
+    - Screenshot 1 (Mobile Cart Sidebar/Drawer): Shows exactly what needs to be built.
+    - Screenshot 2 (Checkout Page): Shows form fields, progress bar.
+    - Screenshot 3 (Order Success): Shows order confirmation details.
+    - Screenshot 4 (Desktop Cart): Shows more context, related products.
+    The primary task is the **Mobile Shopping Cart Overview** (Screenshot 1).
+    ### HTML Structure:
+    - ``: Fixed height to simulate a phone screen, or full viewport.
+    - `<header>`: Sticky/Fixed top or just the top of the list.
+        - `<main>`: Scrollable list of items.
+            - `<footer>`: Sticky bottom with subtotal and buttons.
+                ### Specific Colors:
+                - Red: `#c61111` (approximate from logo)
+                - Light Pink: `#fee2e2` (Tailwind `red-100`) - actually looks a bit more custom in the screenshot, let's
+                use a very light red.
+                - Text colors: `text-gray-900` / `text-gray-400`.
+                Let's build it.</footer>
+        </main>
+    </header>
+</body>
+
+</html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>SinoGems - Electronics &amp; Accessories</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#D11F26", // SinoGems Red
+                        "background-light": "#F9FAFB",
+                        "background-dark": "#111827",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+    <div class="h-11 bg-white dark:bg-slate-900 flex items-center justify-between px-6 sticky top-0 z-50">
+        <span class="text-xs font-semibold">9:41</span>
+        <div class="flex items-center gap-1.5">
+            <span class="material-icons-outlined text-xs">signal_cellular_alt</span>
+            <span class="material-icons-outlined text-xs">wifi</span>
+            <span class="material-icons-outlined text-xs">battery_full</span>
+        </div>
+    </div>
+    <header
+        class="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 py-3 sticky top-11 z-40">
+        <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-primary rounded flex items-center justify-center text-white font-bold">SG</div>
+                <h1 class="text-lg font-bold tracking-tight">SinoGems</h1>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="relative">
+                    <span class="material-icons-outlined text-slate-600 dark:text-slate-300">shopping_cart</span>
+                    <span
+                        class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">3</span>
+                </button>
+                <button class="material-icons-outlined text-slate-600 dark:text-slate-300">menu</button>
+            </div>
+        </div>
+        <div class="relative">
+            <input
+                class="w-full bg-slate-100 dark:bg-slate-800 border-none rounded-full py-2.5 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/20 transition-all"
+                placeholder="Search for products..." type="text" />
+            <span class="material-icons-outlined absolute left-3 top-2.5 text-slate-400 text-lg">search</span>
+        </div>
+    </header>
+    <main class="pb-24">
+        <section class="p-4">
+            <div
+                class="relative overflow-hidden rounded-2xl bg-[#E62E34] p-6 text-white aspect-[16/9] flex flex-col justify-center">
+                <div class="relative z-10 max-w-[60%]">
+                    <h2 class="text-2xl font-bold leading-tight mb-2">Discount on all Electronic appliances</h2>
+                    <p class="text-white/80 text-xs mb-4">Up to 25% off on selected power sockets and chargers.</p>
+                    <button class="bg-white text-primary px-5 py-2 rounded-lg text-sm font-bold shadow-lg">Shop
+                        Now</button>
+                </div>
+                <div class="absolute right-[-20px] bottom-[-20px] w-56 h-56 opacity-90 rotate-[-15deg]">
+                    <img alt="Promotional Electronic Product" class="w-full h-full object-contain"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH-tD_Mv2eH5x5n18Jw17X9g41Dg5l5PTgQ1Mu2m7pjz0VtgpeLo1umXet6v6k9C4yFBbVv7kVrrjuxcd8FCYrwvISDZIVZRbrM9im1DuyqkMHoobXL1_P6WL20QWW0rGKkatJFbpWsnj6D_faVIQbguE04EKdxdDMa4H3HUJVZH3X5r1UdFn2sEEpOY1nzYms5yn4LPgClJqVew13oolChVko_-zh1Y457EDtqmtyvPLzF6mX3KDKNPGAUwRVbz2j7jKUhLZwzTg" />
+                </div>
+            </div>
+        </section>
+        <section class="px-4 mb-8">
+            <div class="bg-primary rounded-2xl p-5 text-white flex items-center justify-between">
+                <div>
+                    <h3 class="text-lg font-bold">Flash Sale</h3>
+                    <p class="text-xs text-white/80">Ending in:</p>
+                </div>
+                <div class="flex gap-2">
+                    <div class="bg-white/20 rounded px-2 py-1 text-center min-w-[40px]">
+                        <span class="block text-sm font-bold">12</span>
+                        <span class="text-[8px] uppercase">Hrs</span>
+                    </div>
+                    <div class="bg-white/20 rounded px-2 py-1 text-center min-w-[40px]">
+                        <span class="block text-sm font-bold">24</span>
+                        <span class="text-[8px] uppercase">Min</span>
+                    </div>
+                    <div class="bg-white/20 rounded px-2 py-1 text-center min-w-[40px]">
+                        <span class="block text-sm font-bold">59</span>
+                        <span class="text-[8px] uppercase">Sec</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="mb-8">
+            <div class="flex items-center justify-between px-4 mb-4">
+                <h2 class="font-bold text-lg">Popular Categories</h2>
+                <button class="text-primary text-sm font-semibold flex items-center">View all <span
+                        class="material-icons-outlined text-sm">chevron_right</span></button>
+            </div>
+            <div class="flex overflow-x-auto hide-scrollbar gap-4 px-4">
+                <div class="flex-shrink-0 flex flex-col items-center gap-2">
+                    <div
+                        class="w-16 h-16 bg-white dark:bg-slate-800 rounded-2xl flex items-center justify-center shadow-sm border border-slate-100 dark:border-slate-800">
+                        <span class="material-icons-outlined text-primary text-2xl">power</span>
+                    </div>
+                    <span class="text-xs font-medium">Multiplug</span>
+                </div>
+                <div class="flex-shrink-0 flex flex-col items-center gap-2">
+                    <div
+                        class="w-16 h-16 bg-white dark:bg-slate-800 rounded-2xl flex items-center justify-center shadow-sm border border-slate-100 dark:border-slate-800">
+                        <span class="material-icons-outlined text-primary text-2xl">headphones</span>
+                    </div>
+                    <span class="text-xs font-medium">Audio</span>
+                </div>
+                <div class="flex-shrink-0 flex flex-col items-center gap-2">
+                    <div
+                        class="w-16 h-16 bg-white dark:bg-slate-800 rounded-2xl flex items-center justify-center shadow-sm border border-slate-100 dark:border-slate-800">
+                        <span class="material-icons-outlined text-primary text-2xl">battery_charging_full</span>
+                    </div>
+                    <span class="text-xs font-medium">Charger</span>
+                </div>
+                <div class="flex-shrink-0 flex flex-col items-center gap-2">
+                    <div
+                        class="w-16 h-16 bg-white dark:bg-slate-800 rounded-2xl flex items-center justify-center shadow-sm border border-slate-100 dark:border-slate-800">
+                        <span class="material-icons-outlined text-primary text-2xl">directions_car</span>
+                    </div>
+                    <span class="text-xs font-medium">Car</span>
+                </div>
+                <div class="flex-shrink-0 flex flex-col items-center gap-2">
+                    <div
+                        class="w-16 h-16 bg-white dark:bg-slate-800 rounded-2xl flex items-center justify-center shadow-sm border border-slate-100 dark:border-slate-800">
+                        <span class="material-icons-outlined text-primary text-2xl">usb</span>
+                    </div>
+                    <span class="text-xs font-medium">Cable</span>
+                </div>
+                <div class="flex-shrink-0 flex flex-col items-center gap-2">
+                    <div
+                        class="w-16 h-16 bg-white dark:bg-slate-800 rounded-2xl flex items-center justify-center shadow-sm border border-slate-100 dark:border-slate-800">
+                        <span class="material-icons-outlined text-primary text-2xl">backpack</span>
+                    </div>
+                    <span class="text-xs font-medium">Bags</span>
+                </div>
+            </div>
+        </section>
+        <section class="px-4 mb-8">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="font-bold text-lg">The Best Offers</h2>
+                <button class="text-primary text-sm font-semibold">View More</button>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800 flex flex-col">
+                    <div class="relative aspect-square bg-slate-50 dark:bg-slate-900/50 p-4">
+                        <img alt="LDNIO Long Extension Cord" class="w-full h-full object-contain"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1wj7Fj3TdOXZfbp8fBkwVmNCVDX8APh-RU_6I9omwoGJvOvDYU_RohARWf3OVoRgANNuit-3GfPQD61_ylvewssPdFOEY4uCT2UEwqGq5__qPz8rOmKyuk3kCUMdDZIycdQKaqARcsxaIVZoSDlpOvfFxC2VukqheSCPiMYxyP9JtZ0jf0LyqLzbN6K3G5kTn7jpSjq89RGQR9S1mEaMZELouo5gxuDY4LFpdMQnsSYwTo7BFInCk_9LdLA6lKuRGppsKCAlQwgg" />
+                        <span
+                            class="absolute top-2 left-2 bg-primary text-white text-[10px] px-2 py-0.5 rounded-full font-bold">HOT</span>
+                    </div>
+                    <div class="p-3 flex flex-col flex-grow">
+                        <p class="text-[10px] text-slate-400 dark:text-slate-500 uppercase font-bold tracking-wider">
+                            Multiplug</p>
+                        <h3 class="text-xs font-bold line-clamp-2 mt-1 mb-2">LDNIO Long Extension Cord 5M</h3>
+                        <div class="flex items-center gap-1 mb-2">
+                            <span class="material-icons-outlined text-[12px] text-yellow-400">star</span>
+                            <span class="text-[10px] font-medium text-slate-400">(4.5)</span>
+                        </div>
+                        <div class="mt-auto">
+                            <div class="flex items-center gap-2">
+                                <span class="text-sm font-bold text-primary">৳ 3,036</span>
+                                <span class="text-[10px] text-slate-400 line-through">৳ 3,500</span>
+                            </div>
+                            <button
+                                class="w-full bg-primary text-white text-xs font-bold py-2 rounded-lg mt-3 flex items-center justify-center gap-1 active:scale-95 transition-transform">
+                                <span class="material-icons-outlined text-sm">add_shopping_cart</span>
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800 flex flex-col">
+                    <div class="relative aspect-square bg-slate-50 dark:bg-slate-900/50 p-4">
+                        <img alt="LDNIO SC2311 Multiplug" class="w-full h-full object-contain"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYVEiVGXUEs3q5J7JL5XhSD4N_P-Z1Gl77APrZjIhFwwbvk08TcEO-rIEpF_IGZFRGvR4BzFol9MI6QbRWUfnHXmcr0tnggXu9UKsfnupvRVT4OvdCkaZlw_SVS2E8zeLjQxEhzEkAy86_j9qFDQeBvJENWXtf8PmpyGGqkSG8fubeapr-k9_TsTGUXVgCLfy90fCG7Syvb7CEvWEfsWb6QXB9ZvFozVR-QFMRIPyKnXxd-8hh1LmC3LpZgcz693o8PgeYP8JtH98" />
+                        <span
+                            class="absolute top-2 left-2 bg-orange-500 text-white text-[10px] px-2 py-0.5 rounded-full font-bold">NEW</span>
+                    </div>
+                    <div class="p-3 flex flex-col flex-grow">
+                        <p class="text-[10px] text-slate-400 dark:text-slate-500 uppercase font-bold tracking-wider">
+                            Charger</p>
+                        <h3 class="text-xs font-bold line-clamp-2 mt-1 mb-2">LDNIO SC2311 3-Port Multiplug</h3>
+                        <div class="flex items-center gap-1 mb-2">
+                            <span class="material-icons-outlined text-[12px] text-yellow-400">star</span>
+                            <span class="text-[10px] font-medium text-slate-400">(4.8)</span>
+                        </div>
+                        <div class="mt-auto">
+                            <div class="flex items-center gap-2">
+                                <span class="text-sm font-bold text-primary">৳ 2,969</span>
+                            </div>
+                            <button
+                                class="w-full bg-primary text-white text-xs font-bold py-2 rounded-lg mt-3 flex items-center justify-center gap-1 active:scale-95 transition-transform">
+                                <span class="material-icons-outlined text-sm">add_shopping_cart</span>
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="px-4 mb-8">
+            <div class="bg-slate-900 rounded-2xl p-6 relative overflow-hidden flex items-center">
+                <div class="relative z-10 w-2/3">
+                    <h3 class="text-white text-xl font-bold mb-2">New Arrival Sockets</h3>
+                    <p class="text-white/60 text-xs mb-4">Premium power management for your home office.</p>
+                    <button
+                        class="bg-white/20 backdrop-blur-md text-white text-xs font-bold px-4 py-2 rounded-lg border border-white/30">Explore
+                        Collection</button>
+                </div>
+                <div class="absolute right-[-20px] w-1/3">
+                    <img alt="Featured Product" class="opacity-80"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8GUymLOTkZwfhNw4JEdXynAoxTcD_IIzFgPJK133xJzoWGYuza9W3RDwXSkMvnyD4JY83zwQfzj3wheqzW_1Vq6aFkaKHqI6ZFzY14G-sa3Lz7PGuZhyArqL1jwq2kyn64vevsxS1PxQFJzLv2rBHwswWTpSJzQ6QVCUf33oVvlUaQ6SpHgS5TaCLCLdRhyrr12XQ7eXf0YhXDAe4YRBSZAXpqX-mkWVtaoCwUgyzwNcvrb5eehWso6CmzG0bUARbtDgrhTE0oFM" />
+                </div>
+            </div>
+        </section>
+        <section class="mb-8">
+            <div class="flex items-center justify-between px-4 mb-4">
+                <h2 class="font-bold text-lg">Premium Bags</h2>
+                <button class="text-primary text-sm font-semibold">See All</button>
+            </div>
+            <div class="flex overflow-x-auto hide-scrollbar gap-4 px-4">
+                <div
+                    class="flex-shrink-0 w-44 bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
+                    <div class="aspect-[4/5] bg-slate-50 dark:bg-slate-900/50 p-2">
+                        <img alt="Golden Wolf Backpack" class="w-full h-full object-contain"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjzmBIcjMHWnrg6S-ePFzEFm7rzKpF7yO0mnDZyW0rWobkO0SZt_emIHwd_CyPHThuXzU6RKh4Ckl3PTCJqLdrldxikWwKH9wLBbIUEvVZi8mQCPVK3LDpxlEdOkLdw7DyZ-1DBpWoxVai4xsf0-oTdEOzTamjXnb1SPKO2SW5ZIeZEO5JqVV_01RKbJ8xJK_iwZYpzT3ruzirBOLxdD2oR5BZ4vv9kYRi49fnBthCczhRXdTlVPAJqk3MToQyRGEnn9U6yEX3Y8w" />
+                    </div>
+                    <div class="p-3">
+                        <h4 class="text-xs font-bold mb-1">Golden Wolf GXB00131</h4>
+                        <p class="text-[10px] text-slate-500 mb-2">In stock</p>
+                        <p class="text-sm font-bold text-primary">৳ 2,181</p>
+                        <button
+                            class="w-full mt-2 border border-primary text-primary text-[10px] font-bold py-1.5 rounded-lg">Add
+                            to Cart</button>
+                    </div>
+                </div>
+                <div
+                    class="flex-shrink-0 w-44 bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800">
+                    <div class="aspect-[4/5] bg-slate-50 dark:bg-slate-900/50 p-2">
+                        <img alt="Golden Wolf Sling" class="w-full h-full object-contain"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxo2wOqagkJIz1867xEXc5GZiY12WxrRiZJaBMurWcWFu2lUCkxeEX00Hyb6AU5DX6Gcn2fpiBToYMxUDRDZ6tZRimxgLxXznLoX7zsceTF-84I8cI06kLJTP5KLSmwXefmiMm6LN1S012U-1DJraILVRcbB9o7p-U24Y9fSFRHKn5xEbj4QYROQBw2UfpxJatF_yiZPXkegl5IDbhf6ICRxnCAHDiilZO3YH-2eSa3gH_ekzPnFNF3ibHcPisBZz-QqydXyrObMc" />
+                    </div>
+                    <div class="p-3">
+                        <h4 class="text-xs font-bold mb-1">GOLDEN WOLF Sling Bag</h4>
+                        <p class="text-[10px] text-slate-500 mb-2">In stock</p>
+                        <p class="text-sm font-bold text-primary">৳ 2,581</p>
+                        <button
+                            class="w-full mt-2 border border-primary text-primary text-[10px] font-bold py-1.5 rounded-lg">Add
+                            to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="px-4 mb-8">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="font-bold text-lg">Car Chargers</h2>
+                <button class="text-primary text-sm font-semibold">Explore All</button>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800 p-3">
+                    <div
+                        class="aspect-square bg-slate-50 dark:bg-slate-900/50 rounded-xl mb-3 flex items-center justify-center p-4">
+                        <img alt="LDNIO C103" class="w-full h-full object-contain"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC28lz35jhr_nBN0tU0VNWtcnyabg8km-Z3uT54nPNYyCHO-MyW3D9LEgcN3GJYz0Y-8O7ufldh39GMGT6OyCvaac3zRRI0TKwlTB0QWrQ5KMG6uCmZj9Tamyo5kwvY7w-oh_AW_vBtOxKeiqGgGt_sn3SjtHeR5DElFyQuelAZOs6CTA6063UH8jjT0zRX-UxOy_1TVK_AXnuFhOGXuWhiGNNFrCK_oRdiE0ycl7YUaP9eeNtng5SiPpfd92muHgHmOnwekNufK0" />
+                    </div>
+                    <p class="text-[10px] text-slate-400 uppercase font-bold mb-1">Charger, Car</p>
+                    <h3 class="text-xs font-bold mb-2 h-8 line-clamp-2">LDNIO C103 60W Dual Port</h3>
+                    <p class="text-sm font-bold text-primary mb-3">৳ 1,640</p>
+                    <button
+                        class="w-full bg-slate-900 dark:bg-slate-700 text-white text-[10px] font-bold py-2 rounded-lg">Quick
+                        Add</button>
+                </div>
+                <div
+                    class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800 p-3">
+                    <div
+                        class="aspect-square bg-slate-50 dark:bg-slate-900/50 rounded-xl mb-3 flex items-center justify-center p-4">
+                        <img alt="LDNIO 30W" class="w-full h-full object-contain"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH5_K_KSKZbb5awp2MQH4h0dZTK72Dow6nHmV_nWCvoMZUKvHmSNFHe1ecjvOGA39RrlOuMMNbdpfn3wV7vxTSGC6wgs00dJAI8e8p6bvkrzU0_mRyE9He4-VRxWfdl0djDuYtTnC50FSA1v4cO0CIwEGpQFitrYStEk2kNx0H6yJ-JwMIfeiuFdyp-QXpi5ByDgHtrWWJwZ9ffPJWeluipfdPL9a6y3FQ60mAdoctSnKem88Rf2veOJnO7cL5wiSEvFJWmSWNVrQ" />
+                    </div>
+                    <p class="text-[10px] text-slate-400 uppercase font-bold mb-1">Charger, Car</p>
+                    <h3 class="text-xs font-bold mb-2 h-8 line-clamp-2">LDNIO 30W QC3.0 USB Fast</h3>
+                    <p class="text-sm font-bold text-primary mb-3">৳ 880</p>
+                    <button
+                        class="w-full bg-slate-900 dark:bg-slate-700 text-white text-[10px] font-bold py-2 rounded-lg">Quick
+                        Add</button>
+                </div>
+            </div>
+        </section>
+        <footer class="bg-slate-100 dark:bg-slate-900/50 px-6 py-10 mt-12">
+            <div class="mb-8">
+                <div class="flex items-center gap-2 mb-4">
+                    <div
+                        class="w-10 h-10 bg-primary rounded flex items-center justify-center text-white font-bold text-xl">
+                        SG</div>
+                    <h2 class="text-xl font-bold">SinoGems</h2>
+                </div>
+                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed mb-6">
+                    We work directly with trusted manufacturers to ensure that every item in our store meets our
+                    rigorous standards for durability and performance.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-primary text-xl">location_on</span>
+                        <div class="text-sm">
+                            <p class="font-bold mb-0.5">Address</p>
+                            <p class="text-slate-500 dark:text-slate-400">House 19, Road 27, Sector 7, Uttara, Dhaka
+                                1230, Bangladesh.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-primary text-xl">phone</span>
+                        <div class="text-sm">
+                            <p class="font-bold mb-0.5">Contact</p>
+                            <p class="text-slate-500 dark:text-slate-400">+880 13 25096499</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-icons-outlined text-primary text-xl">mail</span>
+                        <div class="text-sm">
+                            <p class="font-bold mb-0.5">Email</p>
+                            <p class="text-slate-500 dark:text-slate-400">office@shop.marajanim.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-slate-200 dark:border-slate-800 pt-8 mb-8">
+                <div class="flex justify-between">
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-sm">Useful Links</h4>
+                        <ul class="text-sm text-slate-500 dark:text-slate-400 space-y-2">
+                            <li><a class="hover:text-primary transition-colors" href="#">Home</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Shop</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                            <li><a class="hover:text-primary transition-colors" href="#">Delivery Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="text-right">
+                        <h4 class="font-bold text-sm mb-3">Scan to Shop</h4>
+                        <div class="bg-white p-2 rounded-lg inline-block border border-slate-200">
+                            <img alt="QR Code" class="w-20 h-20"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB3-g7lBaP2cyoNxPK6aihvG5Dfvbfx9fi_hP4mQCXPnPVZGJAyoD3zVb3PUGHrulvS0W82L-2gsuMRSUKAc0t8aTTT-uqiW7EFosODvSmPyOhBiUjDL2wKCq14eUfXj_GBOA0VMjKKSeSq8_NQ8bInfPAA4EtLjJ1TptPej0zWlhyStxr2D4CXkApcIRa-uhp-Oj6VPv7OSma89yYnHBQ-BZREm489YcLwjzM7jReF8vh8d5HKYOCMmKHYKDG9EnmaMga9Mr-iu0" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col items-center gap-6">
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 bg-slate-200 dark:bg-slate-800 rounded-full flex items-center justify-center text-slate-600 dark:text-slate-300"
+                        href="#">
+                        <span class="material-icons-outlined">facebook</span>
+                    </a>
+                    <a class="w-10 h-10 bg-slate-200 dark:bg-slate-800 rounded-full flex items-center justify-center text-slate-600 dark:text-slate-300"
+                        href="#">
+                        <span class="material-icons-outlined">alternate_email</span>
+                    </a>
+                    <a class="w-10 h-10 bg-slate-200 dark:bg-slate-800 rounded-full flex items-center justify-center text-slate-600 dark:text-slate-300"
+                        href="#">
+                        <span class="material-icons-outlined">camera_alt</span>
+                    </a>
+                </div>
+                <div class="text-center">
+                    <p class="text-[10px] text-slate-400">© 2026 SINOGEMSBD Developed By Maraj Anim.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <nav
+        class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 px-6 py-2 pb-6 flex justify-between items-center z-50">
+        <a class="flex flex-col items-center gap-1 text-primary" href="#">
+            <span class="material-icons-outlined">home</span>
+            <span class="text-[10px] font-bold">Home</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+            <span class="material-icons-outlined">grid_view</span>
+            <span class="text-[10px] font-medium">Categories</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+            <span class="material-icons-outlined">favorite_border</span>
+            <span class="text-[10px] font-medium">Wishlist</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+            <span class="material-icons-outlined">person_outline</span>
+            <span class="text-[10px] font-medium">Account</span>
+        </a>
+    </nav>
+    <button
+        class="fixed bottom-24 right-4 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-xl z-30">
+        <span class="material-icons-outlined">chat</span>
+    </button>
+
+</body>
+
+</html>

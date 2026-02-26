@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f20d0d",
+                        "background-light": "#f8f5f5",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <title>Product Details - SinoGems</title>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+    <div
+        class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden max-w-[430px] mx-auto shadow-2xl">
+        <!-- Top Navigation -->
+        <div
+            class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-20">
+            <div
+                class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-start cursor-pointer">
+                <span class="material-symbols-outlined">arrow_back_ios</span>
+            </div>
+            <h2
+                class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">
+                Product Details</h2>
+            <div class="flex w-12 items-center justify-end">
+                <button
+                    class="flex cursor-pointer items-center justify-center rounded-lg h-12 bg-transparent text-slate-900 dark:text-slate-100 p-0">
+                    <span class="material-symbols-outlined">share</span>
+                </button>
+            </div>
+        </div>
+        <!-- Main Product Image -->
+        <div class="@container">
+            <div class="@[480px]:px-4 @[480px]:py-3">
+                <div class="bg-cover bg-center flex flex-col justify-end overflow-hidden bg-white dark:bg-slate-800 @[480px]:rounded-lg min-h-96 relative"
+                    data-alt="Main view of Ldnio white multiplug power strip"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC00or9UV2BgeZxTbm7Gll8SV8VFQr5iRUeILbSMHKpRxZm9vQpK9eU2hMdUxRCxnTRITr230umOSddjXnGH3V3NXWhIwOWvhR7fCSKxKCebwbU7SkfIOjEUDNd1pqby0Bh_qOie2zspwGVhlRu3-BTqFP3U2rQD85MKoVqHk97DxjqEVmMjgRZGbMdygvnodoT-bbmT_vlfrK9r06ugpq4uR7hLYjNa93mf5JpW00WH91Q4TEch42P9ahSOTmvtyxxeU6iP1zOjfA");'>
+                    <div class="absolute top-4 right-4">
+                        <button class="bg-white/80 dark:bg-background-dark/80 p-2 rounded-full shadow-sm">
+                            <span class="material-symbols-outlined text-primary">favorite</span>
+                        </button>
+                    </div>
+                    <div class="flex justify-center gap-2 p-5 bg-gradient-to-t from-black/40 to-transparent">
+                        <div class="size-2 rounded-full bg-primary"></div>
+                        <div class="size-2 rounded-full bg-white opacity-50"></div>
+                        <div class="size-2 rounded-full bg-white opacity-50"></div>
+                        <div class="size-2 rounded-full bg-white opacity-50"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Thumbnails Carousel -->
+        <div
+            class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+            <div class="flex items-stretch p-4 gap-3">
+                <div class="flex h-20 w-20 flex-col gap-4 rounded-lg border-2 border-primary overflow-hidden">
+                    <div class="w-full h-full bg-center bg-no-repeat bg-cover"
+                        data-alt="Close up view of the multiplug sockets"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB61QdwaDK-RiwFYpw_2_AnRjg-sWu6CnlWgks2SEn4bIJkDJ7dVM-8OlJr_5G1eoVNIjbxQaxE5Y4M0GJG8I_IDT0UTpiKxq6uQ6CXhJ7qGqC8AgBINKdfoo4HLTsOF6MVduL81HMI8_Vh0q0ZsOljKw1Did6wIo6sWFf5GnFQ5lJq1yguIWsxi2EaH3HsCiAQq2HMZ95ijb6YaSooLox0qymWRnGXNgHbGL1b-qTJ7lRnqYZktLcEvFMO3h95p2IjXEdfWc8i6x4");'>
+                    </div>
+                </div>
+                <div
+                    class="flex h-20 w-20 flex-col gap-4 rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <div class="w-full h-full bg-center bg-no-repeat bg-cover"
+                        data-alt="Side view of the power strip cable"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuChZrfXCrxNT2QxdQw-YvePyNIeW1qnp8P9euEclqummRmhE0RQkLvnKioXek7csDeb0aUQx-bsJhiMDZWsHQkhVjd10o-DO19r3PfxQjxbya05cCuf6nNMH66DyKit4P8McB7pcJ-6gaT3IkFTL6VDVKXWI82gJ5MkLHzZi5CiEP1YZyfoXm3iyBcPmutOSHaKAZjHCAtDp-ZT8fRQp2Jgv2VhRc1pIRRhR-E4_Edeoi6s3sKKMKUplCDFUEA4ZE7fAdWC7kLBxtA");'>
+                    </div>
+                </div>
+                <div
+                    class="flex h-20 w-20 flex-col gap-4 rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <div class="w-full h-full bg-center bg-no-repeat bg-cover"
+                        data-alt="Packaging box for the Ldnio multiplug"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcs-DneG1e2UpYl2TaT3LldSDTYpGXb2eVHux0BeYBeEkcJWwywBHfldPsPa6C_kmrhDzPwr98Te4UQoQpr7u23MFcFXOh9DxoLfQMtQTM1CdMVBsY2qaTMkhbVxw4cF6lq1v99A6gxbW3m47HXAas5EvB1gSijgVeCpqljC_czNR89cN4a7BLX3iS3ZZqR4ycyFhLJj9hoxksPKKALQdeYYTqYfrNQF8Nc8okpKILyUGpSux4GJIPcNpWhVv5L1DZ8yGbV5vUWAc");'>
+                    </div>
+                </div>
+                <div
+                    class="flex h-20 w-20 flex-col gap-4 rounded-lg border border-slate-200 dark:border-slate-700 overflow-hidden">
+                    <div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="USB charging ports detail view"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXVv3jli3jtoueBAjt8uI0oZ-iH6NU1HunOz6ayEOOvltdsOEx-BlJkvgMU-LAeHrKUAHZRODau5VTqAlv96r4q6RPmBICzqPt2HtHvFq42fAWxFGydfi6iG0KtHvxgHCODCLZY1r8s5976y4H0Z0GUELqLy87eQU29g8mmMQcKawWctjzRF9XdEYL_nGzw4ziwUGBb3U4PG42xNJYAiXXfuQhH-kF1pKoeoOqVG3XWRd8BwktxYm3gfFFutN1lO7Vv6qMlKH1euQ");'>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Product Info Section -->
+        <div class="px-4 pt-4">
+            <div class="flex justify-between items-start">
+                <h1 class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight flex-1">Ldnio Multiplug -
+                    6 Sockets &amp; 4 USB Ports</h1>
+            </div>
+            <div class="flex items-center gap-2 mt-2">
+                <div class="flex text-primary">
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    <span class="material-symbols-outlined text-sm">star</span>
+                    <span class="material-symbols-outlined text-sm text-slate-300 dark:text-slate-600">star</span>
+                </div>
+                <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">(124 Reviews)</span>
+            </div>
+            <h2 class="text-primary text-3xl font-bold leading-tight mt-3">$25.00</h2>
+        </div>
+        <!-- Quantity Selector -->
+        <div class="px-4 py-6">
+            <p class="text-sm font-bold text-slate-700 dark:text-slate-300 mb-3 uppercase tracking-wider">Quantity</p>
+            <div class="flex items-center gap-4">
+                <div
+                    class="flex items-center border border-slate-200 dark:border-slate-700 rounded-lg overflow-hidden bg-white dark:bg-slate-800 shadow-sm">
+                    <button class="px-4 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+                        <span class="material-symbols-outlined text-lg leading-none">remove</span>
+                    </button>
+                    <span class="px-6 py-2 font-bold text-lg border-x border-slate-200 dark:border-slate-700">1</span>
+                    <button class="px-4 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+                        <span class="material-symbols-outlined text-lg leading-none">add</span>
+                    </button>
+                </div>
+                <span class="text-xs text-slate-400 italic">Only 12 left in stock!</span>
+            </div>
+        </div>
+        <!-- Expandable Tabs / Accordion -->
+        <div class="px-4 pb-24">
+            <!-- Description -->
+            <div class="border-t border-slate-200 dark:border-slate-800 py-4">
+                <div class="flex justify-between items-center mb-2">
+                    <h3 class="font-bold text-slate-900 dark:text-slate-100">Product Description</h3>
+                    <span class="material-symbols-outlined text-slate-400">expand_less</span>
+                </div>
+                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                    This premium Ldnio Multiplug features advanced surge protection and fire-retardant materials. With 6
+                    AC sockets and 4 fast-charging USB ports, it's the perfect power solution for your home office or
+                    entertainment center. The 2-meter heavy-duty cable ensures flexibility and durability.
+                </p>
+            </div>
+            <!-- Specifications -->
+            <div class="border-t border-slate-200 dark:border-slate-800 py-4">
+                <div class="flex justify-between items-center">
+                    <h3 class="font-bold text-slate-900 dark:text-slate-100">Specifications</h3>
+                    <span class="material-symbols-outlined text-slate-400">expand_more</span>
+                </div>
+            </div>
+            <!-- Reviews -->
+            <div class="border-t border-slate-200 dark:border-slate-800 py-4">
+                <div class="flex justify-between items-center">
+                    <h3 class="font-bold text-slate-900 dark:text-slate-100">Reviews</h3>
+                    <span class="material-symbols-outlined text-slate-400">expand_more</span>
+                </div>
+            </div>
+        </div>
+        <!-- Sticky Footer Buttons -->
+        <div
+            class="fixed bottom-0 left-0 right-0 max-w-[430px] mx-auto bg-white/90 dark:bg-background-dark/90 backdrop-blur-md p-4 flex gap-4 border-t border-slate-200 dark:border-slate-800 z-30">
+            <button
+                class="flex-1 border-2 border-primary text-primary bg-white dark:bg-transparent font-bold py-4 rounded-xl transition-all active:scale-95 flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined">shopping_cart</span>
+                Add to Cart
+            </button>
+            <button
+                class="flex-1 bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/30 transition-all active:scale-95 flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined">bolt</span>
+                Buy Now
+            </button>
+        </div>
+    </div>
+</body>
+
+</html>

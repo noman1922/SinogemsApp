@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Checkout Billing Details - SinoGems</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#c21515",
+                        "background-light": "#f9fafb",
+                        "background-dark": "#111827",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .ios-input {
+            appearance: none;
+            -webkit-appearance: none;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+    <div
+        class="h-11 w-full bg-white dark:bg-gray-900 flex items-center justify-between px-6 sticky top-0 z-50 border-b border-gray-100 dark:border-gray-800">
+        <span class="text-sm font-semibold">9:41</span>
+        <div class="flex items-center space-x-1.5">
+            <span class="material-icons text-lg">signal_cellular_alt</span>
+            <span class="material-icons text-lg">wifi</span>
+            <span class="material-icons text-lg rotate-90">battery_full</span>
+        </div>
+    </div>
+    <header class="bg-white dark:bg-gray-900 px-4 py-3 flex items-center justify-between shadow-sm">
+        <button class="p-2 -ml-2 text-slate-600 dark:text-slate-300">
+            <span class="material-icons">arrow_back_ios</span>
+        </button>
+        <h1 class="text-lg font-bold tracking-tight text-primary uppercase">SinoGems</h1>
+        <button class="p-2 -mr-2 text-slate-600 dark:text-slate-300">
+            <span class="material-icons">more_horiz</span>
+        </button>
+    </header>
+    <div class="bg-primary px-4 py-4 flex items-center justify-center space-x-3">
+        <div class="flex items-center text-white/60 text-xs font-medium uppercase tracking-wider">
+            <span>Cart</span>
+            <span class="material-icons text-[10px] mx-1">chevron_right</span>
+        </div>
+        <div class="flex items-center text-white text-xs font-bold uppercase tracking-wider">
+            <span>Checkout</span>
+            <span class="material-icons text-[10px] mx-1">chevron_right</span>
+        </div>
+        <div class="flex items-center text-white/60 text-xs font-medium uppercase tracking-wider">
+            <span>Complete</span>
+        </div>
+    </div>
+    <main class="p-4 pb-32">
+        <h2 class="text-xl font-bold mb-6 text-slate-800 dark:text-white">Billing details</h2>
+        <form class="space-y-4">
+            <div class="grid grid-cols-2 gap-4">
+                <div>
+                    <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">First name <span
+                            class="text-primary">*</span></label>
+                    <input
+                        class="w-full ios-input rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary transition-colors"
+                        type="text" value="Maraj" />
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">Last name <span
+                            class="text-primary">*</span></label>
+                    <input
+                        class="w-full ios-input rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary transition-colors"
+                        type="text" value="Anim" />
+                </div>
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">Country / Region
+                    <span class="text-primary">*</span></label>
+                <div class="relative">
+                    <select
+                        class="w-full appearance-none rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary pr-10">
+                        <option>Bangladesh</option>
+                    </select>
+                    <span
+                        class="material-icons absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">expand_more</span>
+                </div>
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">Street address <span
+                        class="text-primary">*</span></label>
+                <input
+                    class="w-full mb-3 rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                    placeholder="House number and street name" type="text"
+                    value="Village-Marka, P.O-Harbaid, P.S-Tongi" />
+                <input
+                    class="w-full rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                    placeholder="Apartment, suite, unit, etc. (optional)" type="text" />
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">Town / City <span
+                        class="text-primary">*</span></label>
+                <input
+                    class="w-full rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                    type="text" value="Gazipur" />
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">District <span
+                        class="text-primary">*</span></label>
+                <div class="relative">
+                    <select
+                        class="w-full appearance-none rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary pr-10">
+                        <option>Gazipur</option>
+                        <option>Dhaka</option>
+                    </select>
+                    <span
+                        class="material-icons absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">expand_more</span>
+                </div>
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">Postcode / ZIP
+                    (optional)</label>
+                <input
+                    class="w-full rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                    type="text" value="1710" />
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">Phone <span
+                        class="text-primary">*</span></label>
+                <input
+                    class="w-full rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                    type="tel" value="+8801711350209" />
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">Email address <span
+                        class="text-primary">*</span></label>
+                <input
+                    class="w-full rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                    type="email" value="animm914@gmail.com" />
+            </div>
+            <div class="flex items-center space-x-2 py-2">
+                <input
+                    class="rounded text-primary focus:ring-primary border-gray-300 dark:bg-gray-800 dark:border-gray-700"
+                    id="ship_diff" type="checkbox" />
+                <label class="text-sm font-medium text-slate-700 dark:text-slate-300" for="ship_diff">Ship to a
+                    different address?</label>
+            </div>
+            <div>
+                <label class="block text-sm font-medium mb-1.5 text-slate-600 dark:text-slate-400">Order notes
+                    (optional)</label>
+                <textarea
+                    class="w-full rounded-lg border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 dark:text-white focus:ring-primary focus:border-primary"
+                    placeholder="Notes about your order, e.g. special notes for delivery." rows="3"></textarea>
+            </div>
+        </form>
+        <div class="mt-10 mb-6">
+            <h2 class="text-xl font-bold mb-4 text-slate-800 dark:text-white">Payment Information</h2>
+            <div class="bg-slate-50 dark:bg-gray-800/50 rounded-xl p-4 border border-slate-100 dark:border-gray-700">
+                <div class="flex items-center space-x-3 mb-2">
+                    <div class="w-4 h-4 rounded-full border-4 border-primary bg-white dark:bg-gray-900"></div>
+                    <span class="font-semibold text-slate-800 dark:text-white">Cash on delivery</span>
+                </div>
+                <div class="pl-7">
+                    <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Pay with cash upon delivery.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-start space-x-2 mb-8">
+            <input
+                class="mt-1 rounded text-primary focus:ring-primary border-gray-300 dark:bg-gray-800 dark:border-gray-700"
+                id="terms" type="checkbox" />
+            <label class="text-xs text-slate-500 dark:text-slate-400 leading-normal" for="terms">
+                I have read and agree to the <a class="text-primary hover:underline" href="#">Terms &amp;
+                    Conditions</a>, <a class="text-primary hover:underline" href="#">Privacy Policy</a>, <a
+                    class="text-primary hover:underline" href="#">Return &amp; Refund Policy</a>, and <a
+                    class="text-primary hover:underline" href="#">Delivery Policy</a>. <span
+                    class="text-primary">*</span>
+            </label>
+        </div>
+    </main>
+    <div
+        class="fixed bottom-0 left-0 right-0 bg-white dark:bg-gray-900 border-t border-slate-100 dark:border-gray-800 p-4 pb-8 safe-area-bottom shadow-2xl">
+        <div class="max-w-md mx-auto flex flex-col space-y-4">
+            <div class="flex items-center justify-between px-1">
+                <span class="text-slate-500 dark:text-slate-400 font-medium">Order Total:</span>
+                <span class="text-xl font-bold text-primary">৳ 3,290.00</span>
+            </div>
+            <button
+                class="w-full bg-primary hover:bg-red-700 text-white font-bold py-4 rounded-xl shadow-lg transition-transform active:scale-[0.98] uppercase tracking-wide">
+                Place Order
+            </button>
+        </div>
+    </div>
+    <div class="fixed bottom-1 left-1/2 -translate-x-1/2 w-32 h-1 bg-gray-300 dark:bg-gray-700 rounded-full z-[60]">
+    </div>
+
+</body>
+
+</html>

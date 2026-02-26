@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1",
+        "name": "Multiplug",
+        "icon": "power"
+    },
+    {
+        "id": "2",
+        "name": "Audio",
+        "icon": "headphones"
+    },
+    {
+        "id": "3",
+        "name": "Charger",
+        "icon": "battery-charging"
+    },
+    {
+        "id": "4",
+        "name": "Car",
+        "icon": "car"
+    },
+    {
+        "id": "5",
+        "name": "Cable",
+        "icon": "usb"
+    },
+    {
+        "id": "6",
+        "name": "Bags",
+        "icon": "backpack"
+    }
+]
